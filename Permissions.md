@@ -12,6 +12,6 @@
 
 `blackcarrot.bypass.possess` bypass possess restrictions
 
-`blackcarrot.bypass.use.<ID>` bypass use restrictions for item with given
+`blackcarrot.bypass.use.<ID>` bypass use restrictions for item with given ID
 
-`blackcarrot.bypass.possess.<ID>` bypass possess restrictions for item with given
+`blackcarrot.bypass.possess.<ID>` bypass possess restrictions for item with given ID
