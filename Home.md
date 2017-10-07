@@ -4,7 +4,7 @@ Here is the official wiki for the BlackCarrot plugin. BlackCarrot is a blacklist
 
 #### Summary
 
-* [Admin Guide](https://github.com/TheoKah/BlackCarrot/wiki/Admin-Guide)
+* [Commands Guide](https://github.com/TheoKah/BlackCarrot/wiki/Commands-Guide)
 * [Permissions](https://github.com/TheoKah/BlackCarrot/wiki/Permissions)
 
 #### Useful links
